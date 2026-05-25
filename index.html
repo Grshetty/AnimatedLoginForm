@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Creative Login Form by Gr.Shetty</title>
+
+        <!-- Import Google Fonts: Serif for classic titles, Montserrat for clean interface -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+        <!-- Classic Stylesheet -->
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <!-- Watermark Grid Pattern Layer for screenshot security -->
+        <div class="bg-watermark" id="bg-watermark">
+            <div class="watermark-row">
+                <span>Gr.Shetty Secured Asset</span> • <span>Gr.Shetty Secured Asset</span> • <span>Gr.Shetty Secured Asset</span> • <span>Gr.Shetty Secured Asset</span>
+            </div>
+            <div class="watermark-row">
+                <span>Gr.Shetty Secured Asset</span> • <span>Gr.Shetty Secured Asset</span> • <span>Gr.Shetty Secured Asset</span> • <span>Gr.Shetty Secured Asset</span>
+            </div>
+            <div class="watermark-row">
+                <span>Gr.Shetty Secured Asset</span> • <span>Gr.Shetty Secured Asset</span> • <span>Gr.Shetty Secured Asset</span> • <span>Gr.Shetty Secured Asset</span>
+            </div>
+            <div class="watermark-row">
+                <span>Gr.Shetty Secured Asset</span> • <span>Gr.Shetty Secured Asset</span> • <span>Gr.Shetty Secured Asset</span> • <span>Gr.Shetty Secured Asset</span>
+            </div>
+            <div class="watermark-row">
+                <span>Gr.Shetty Secured Asset</span> • <span>Gr.Shetty Secured Asset</span> • <span>Gr.Shetty Secured Asset</span> • <span>Gr.Shetty Secured Asset</span>
+            </div>
+            <div class="watermark-row">
+                <span>Gr.Shetty Secured Asset</span> • <span>Gr.Shetty Secured Asset</span> • <span>Gr.Shetty Secured Asset</span> • <span>Gr.Shetty Secured Asset</span>
+            </div>
+            <div class="watermark-row">
+                <span>Gr.Shetty Secured Asset</span> • <span>Gr.Shetty Secured Asset</span> • <span>Gr.Shetty Secured Asset</span> • <span>Gr.Shetty Secured Asset</span>
+            </div>
+            <div class="watermark-row">
+                <span>Gr.Shetty Secured Asset</span> • <span>Gr.Shetty Secured Asset</span> • <span>Gr.Shetty Secured Asset</span> • <span>Gr.Shetty Secured Asset</span>
+            </div>
+        </div>
+
+
+
+        <!-- Elegant Loading Overlay -->
+        <div class="loader-overlay" id="loader-overlay">
+            <div class="loader-content">
+                <div class="spinner"></div>
+                <div class="loader-text">Please wait for the man, he is on his way...</div>
+            </div>
+        </div>
+
+        <!-- Full Screen Visme Container -->
+        <div class="visme-container" id="visme-container">
+            <iframe
+                src="https://forms.visme.co/formsPlayer/_embed/g7ddqxx0-untitled-project?fullPage=true&embedIframeId=1"
+                class="vismeForms"
+                id="visme-iframe"
+                title="Webinar Registration Form"
+                allowfullscreen="true"
+                webkitallowfullscreen="true"
+                mozallowfullscreen="true"
+                scrolling="no"
+            ></iframe>
+        </div>
+
+        <!-- Beautiful Floating Logo Seal Watermark -->
+        <div class="floating-seal" id="security-seal">
+            <div class="seal-icon">GS</div>
+            <div class="seal-text">
+                <span class="seal-title">Secured By</span>
+                <span class="seal-name">Gr.Shetty</span>
+            </div>
+        </div>
+
+        <!-- Security Warning Alert Toast -->
+        <div class="security-toast" id="security-toast">
+            <svg viewBox="0 0 24 24">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/>
+            </svg>
+            <span id="toast-message">Security Protocol: Direct copy & inspect operations are restricted.</span>
+        </div>
+
+        <!-- Loader Transition Script -->
+        <script>
+            (function() {
+                const iframe = document.getElementById('visme-iframe');
+                const loader = document.getElementById('loader-overlay');
+                if (iframe && loader) {
+                    iframe.addEventListener('load', function() {
+                        loader.style.opacity = '0';
+                        setTimeout(function() {
+                            loader.style.display = 'none';
+                        }, 500);
+                    });
+                }
+            })();
+        </script>
+
+        <!-- SECURITY & CODE ANTI-THEFT PROTECTION KERNEL -->
+        <script src="security.js"></script>
+    </body>
+</html>
